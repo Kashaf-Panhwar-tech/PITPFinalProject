@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+}
+.firstDiv {
+    background-color: #014259;
+    color: #fff;
+    padding: 80px 20px 40px 20px;
+    text-align: center;
+}
+
+.firstDiv h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    font-weight: 400;
+}
+
+.firstDiv h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.firstDiv p {
+    font-size: 1rem;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.secondDiv {
+    padding: 60px 20px;
+    background-color: #f2f2f2;
+    text-align: center;
+}
+
+.secondDiv p {
+    font-size: 1rem;
+    max-width: 800px;
+    margin: 0 auto 20px auto;
+}
+
+.secondDiv button {
+    background-color: #014259;
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.secondDiv button:hover {
+    background-color: #002a39;
+}
+
+.thirdDiv {
+    padding: 60px 20px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.thirdDiv img {
+    max-width: 300px;
+    width: 100%;
+    border-radius: 10px;
+}
+
+.thirdDiv h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: #014259;
+}
+
+.thirdDiv p {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+@media (max-width: 992px) {
+    .thirdDiv {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .thirdDiv img {
+        margin: 0 auto;
+    }
+
+    .thirdDiv h2 {
+        font-size: 1.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .firstDiv h1 {
+        font-size: 2rem;
+    }
+
+    .thirdDiv h2 {
+        font-size: 1.5rem;
+    }
+
+    .secondDiv p, .thirdDiv p {
+        font-size: 0.9rem;
+    }
+
+    .secondDiv button {
+        width: 100%;
+        padding: 10px 0;
+    }
+}

@@ -1,0 +1,39 @@
+{
+  "news": [
+    {
+      "title": "MUET Ranked Among Top Engineering Universities",
+      "date": "2025-11-10",
+      "image": "/muet.jfif",
+      "description": "MUET achieved a top ranking in the latest HEC evaluation, highlighting academic excellence and research innovation."
+    },
+    {
+      "title": "Workshop on AI and Emerging Technologies",
+      "date": "2025-11-08",
+      "image": "/workshop.jfif",
+      "description": "A one-day workshop on Artificial Intelligence and Emerging Technologies was held at MUET Auditorium."
+    }
+  ],
+  "events": [
+    {
+      "title": "Seminar on Climate Change",
+      "date": "2025-12-05",
+      "image": "/climatechange.jfif",
+      "description": "An awareness seminar organized by the Department of Environmental Engineering.",
+      "type": "upcoming"
+    },
+    {
+      "title": "Convocation 2024",
+      "date": "2024-12-20",
+      "image": "/convocation.jfif",
+      "description": "MUET successfully conducted its annual convocation for graduating students.",
+      "type": "past"
+    }
+  ],
+  "applications": [
+    {
+      "name": "Ahmed",
+      "email": "ahmed110@gmail.com",
+      "program": "BE Software Engineering"
+    }
+  ]
+}

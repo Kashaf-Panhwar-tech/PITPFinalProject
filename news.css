@@ -1,0 +1,130 @@
+
+
+header {
+  text-align: center;
+  padding: 1rem;
+  background-color:  #014259;
+  height: 70px;
+  width: 1277px;
+  color: #fff;
+}
+#newsHeading{
+    margin-left: 20px;
+    font-weight: 600;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.text{
+    margin-left: 20px;
+    font-weight: 600;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+#loadMoreNews{
+    width: 100px;
+    height: 40px;
+    margin-left: 50px;
+    background-color: #004a99;
+    color: #f8f9fa  ;
+    border: 1px solid #004a99 ;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  margin-left: 30px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 15px;
+}
+
+.card-content h4 {
+  margin: 0 0 10px;
+  color: #004a99;
+}
+
+.card-content p {
+  font-size: 14px;
+  color: #555;
+}
+
+.card-content small {
+  display: block;
+  margin-top: 10px;
+  color: #999;
+}
+#secondHeader {
+  background-color: #002a39;
+  color: #f7fdff;
+  position: relative;
+  height: 100px;
+  left: 0;
+  width: 100%;
+  z-index: 999;
+  padding: 10px 30px;
+}
+
+.secondNav {
+  display: flex;
+  align-items: center;
+}
+
+#logoMuet {
+ height: 90px;
+  width: auto;
+  margin-left: 10px;
+  filter: brightness(1.8);
+}
+
+#firstSpan {
+  margin-left: 10px;
+}
+
+#mehranName {
+  font-size: 20px;
+  font-weight: bolder;
+  font-family: "Roboto Flex", sans-serif;
+  font-optical-sizing: auto;
+  color: #ffffff; 
+  text-shadow:
+    2px 2px 6px rgba(0, 0, 0, 0.7),
+    0 0 10px rgba(36, 119, 146, 0.8);
+}
+
+.lastName {
+  font-size: 13.5px;
+}
+
+#webpages {
+  display: flex;
+  gap: 50px;
+  margin-left: 400px;
+}
+
+#webpages a {
+  text-decoration: none;
+  color: #f7fdff;
+  font-weight: 1000;
+  font-family: "DM Serif Display", serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #ffffff; 
+  text-shadow:
+    2px 2px 6px rgba(0, 0, 0, 0.7),
+    0 0 10px rgba(36, 119, 146, 0.8);
+}

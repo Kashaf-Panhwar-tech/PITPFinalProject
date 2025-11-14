@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Apply Now</title>
+  <link rel="stylesheet" href="form.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Mehran University Admission Form</h1>
+  </header>
+
+  <main class="container">
+    <!-- Form Section -->
+    <section class="form-section">
+      <h2>Apply Now</h2>
+      <form id="applyForm">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="program">Program</label>
+          <input type="text" id="program" name="program" required>
+        </div>
+
+        <button type="submit" class="btn">Submit</button>
+      </form>
+      <button class="btn" onclick="window.location.href='view.html'">View Form ↗</button>
+    </section>
+
+    <!-- Display Section -->
+    <section class="list-section">
+      <h2>Submitted Applications</h2>
+      <div id="applicationList" class="app-list">
+        <!-- Backend data will appear here -->
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // You'll connect this with backend later
+    document.getElementById('applyForm').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const form = e.target;
+      const data = {
+        name: form.name.value,
+        email: form.email.value,
+        program: form.program.value
+      };
+
+      const res = await fetch('http://localhost:3000/apply', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify(data)
+      });
+
+      const result = await res.json();
+      alert(result.message);
+      form.reset();
+    });
+  </script>
+</body>
+</html>
